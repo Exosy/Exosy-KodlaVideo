@@ -1,0 +1,12 @@
+{
+  "name": "exosy-kodla-video",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "HTML ve JavaScript ile çizilen sahneyi kare kare MP4 videoya çevirir",
+  "license": "MIT",
+  "bin": { "kodla-video": "kodla-video.mjs" },
+  "scripts": { "test": "node --test test/*.test.mjs" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "playwright-core": "^1.65.2" }
+}
